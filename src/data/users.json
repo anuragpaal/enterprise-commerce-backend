@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "name": "Admin User",
+    "email": "admin@company.com",
+    "password": "$2b$10$BNPkOVULN9eM9VWo3XFI0Sc4Z3VTfNX5DSj/CccMuq0bVZO.jGWa",
+    "role": "Admin",
+    "status": "Active"
+  },
+  {
+    "id": 2,
+    "name": "Manager User",
+    "email": "manager@company.com",
+    "password": "$2b$10$IFUPqD2sycSd71A5NeTSEuz.L6OYatgRGcG9cgS7Uk71MEbHu6eay",
+    "role": "Manager",
+    "status": "Active"
+  },
+  {
+    "id": 3,
+    "name": "Employee User",
+    "email": "employee@company.com",
+    "password": "$2b$10$PBs3VnhN8i..tEsASOZKFe.Ljs1VmK3HhKwbhleSQWZxo06YqW5aDe",
+    "role": "Employee",
+    "status": "Active"
+  }
+]
